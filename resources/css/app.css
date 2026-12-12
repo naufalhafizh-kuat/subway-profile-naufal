@@ -1,0 +1,36 @@
+@import "bootstrap/dist/css/bootstrap.min.css";
+
+:root {
+    --subway-green: #008c15;
+    --subway-yellow: #ffc20e;
+}
+
+.bg-subway-green {
+    background-color: var(--subway-green) !important;
+}
+
+.bg-subway-yellow {
+    background-color: var(--subway-yellow) !important;
+}
+
+.text-subway-green {
+    color: var(--subway-green) !important;
+}
+
+.text-subway-yellow {
+    color: var(--subway-yellow) !important;
+}
+
+.btn-subway {
+    background-color: var(--subway-yellow);
+    color: #000;
+    font-weight: bold;
+    border-radius: 25px;
+    padding: 8px 20px;
+    border: none;
+}
+
+.btn-subway:hover {
+    background-color: #e5ac00;
+    color: #000;
+}
